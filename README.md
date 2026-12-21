@@ -1,1 +1,1 @@
-# Banking-Fraud-Risk-Analysis_SQL_Project
+# Banking-Fraud-Risk-Analysis-SQL-Project
